@@ -1,7 +1,7 @@
 const express = require('express');
-const { createGarage, getMyGarage, getAllGarages } = require('../controllers/garageController');
+const { createGarage, getMyGarage, getAllGarages } = require('../controllers/GGarageController');
 const authMiddleware = require('../middlewares/authMiddleware');
-const { getMyBookings } = require('../controllers/garageController');
+const { getMyBookings } = require('../controllers/GGarageController');
 
 
 
